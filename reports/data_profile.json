@@ -1,0 +1,51 @@
+{
+  "raw_profile": {
+    "rows": 284807,
+    "columns": 31,
+    "legitimate": 284315,
+    "fraud": 492,
+    "fraud_pct": 0.1727,
+    "missing_values_total": 0,
+    "exact_duplicate_rows": 1081,
+    "duplicate_feature_vectors": 1081,
+    "feature_vectors_with_conflicting_labels": 0,
+    "time_span_hours": 48.0,
+    "amount_mean_legit": 88.29,
+    "amount_mean_fraud": 122.21,
+    "amount_median_legit": 22.0,
+    "amount_median_fraud": 9.25,
+    "amount_max": 25691.16,
+    "zero_amount_rows": 1825
+  },
+  "rows_after_dedup": 283726,
+  "fraud_after_dedup": 473,
+  "split_strategy": "chronological (Time-ordered) 70/15/15",
+  "splits": {
+    "train": {
+      "rows": 198608,
+      "fraud": 366,
+      "fraud_pct": 0.1843,
+      "time_start_h": 0.0,
+      "time_end_h": 36.92
+    },
+    "val": {
+      "rows": 42559,
+      "fraud": 55,
+      "fraud_pct": 0.1292,
+      "time_start_h": 36.92,
+      "time_end_h": 42.03
+    },
+    "test": {
+      "rows": 42559,
+      "fraud": 52,
+      "fraud_pct": 0.1222,
+      "time_start_h": 42.03,
+      "time_end_h": 48.0
+    }
+  },
+  "cross_partition_feature_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

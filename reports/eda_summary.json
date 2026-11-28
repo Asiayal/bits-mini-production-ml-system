@@ -1,0 +1,23 @@
+{
+  "top_separating_features_smd": {
+    "V14": 2.259,
+    "V4": 2.013,
+    "V11": 1.882,
+    "V12": 1.867,
+    "V10": 1.606,
+    "V16": 1.482
+  },
+  "top_abs_corr_with_target": {
+    "V17": 0.326,
+    "V14": 0.303,
+    "V12": 0.261,
+    "V10": 0.217,
+    "V16": 0.197,
+    "V3": 0.193,
+    "V7": 0.187,
+    "V11": 0.155
+  },
+  "pca_features_pairwise_max_abs_corr": 0.0,
+  "night_share_legit_0_6h": 0.0837,
+  "night_share_fraud_0_6h": 0.252
+}

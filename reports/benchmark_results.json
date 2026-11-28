@@ -1,0 +1,74 @@
+{
+  "environment": {
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cpus": 2,
+    "ram_gb": 8.4,
+    "os": "Linux 6.18.44-fc-v880",
+    "python": "3.13.18",
+    "uvicorn_workers": 1,
+    "server": "uvicorn 0.54.0, fastapi 0.165.0",
+    "model": "LightGBM 4.7.0 in sklearn 1.9.1 Pipeline",
+    "client": "python requests (keep-alive session), same host as server",
+    "note": "Local empirical benchmark on a shared cloud container; not a production SLA."
+  },
+  "warmup_requests": 50,
+  "sequential": {
+    "requests": 1000,
+    "successful": 1000,
+    "total_time_s": 8.937,
+    "p50_ms": 8.718,
+    "p95_ms": 11.424,
+    "p99_ms": 13.334,
+    "mean_ms": 8.93,
+    "std_ms": 1.389,
+    "min_ms": 7.277,
+    "max_ms": 15.129,
+    "throughput_rps": 111.9
+  },
+  "concurrent": {
+    "requests": 1000,
+    "successful": 1000,
+    "total_time_s": 10.286,
+    "p50_ms": 79.842,
+    "p95_ms": 113.651,
+    "p99_ms": 140.301,
+    "mean_ms": 82.182,
+    "std_ms": 20.095,
+    "min_ms": 23.538,
+    "max_ms": 231.547,
+    "throughput_rps": 97.2,
+    "concurrency": 8
+  },
+  "http_batch_endpoint": {
+    "records": 10000,
+    "batch_size": 500,
+    "batches": 20,
+    "mean_batch_latency_ms": 35.32,
+    "p95_batch_latency_ms": 45.04,
+    "records_per_second": 14156.6
+  },
+  "offline_batch_cli": {
+    "rows": 42559,
+    "runs": 3,
+    "records_per_second_median": 52496.5,
+    "seconds_median": 0.811
+  },
+  "server_metrics_snapshot": {
+    "counts": {
+      "scored": 12050,
+      "fraud_alerts": 17,
+      "out_of_range_warnings": 1,
+      "requests": 2070
+    },
+    "error_rate": 0.0,
+    "invalid_input_rate": 0.0,
+    "fraud_alert_rate": 0.0014107883817427386,
+    "latency_ms": {
+      "p50": 11.790644000029715,
+      "p95": 88.85568989999229,
+      "p99": 114.49520595997
+    },
+    "score_mean": 0.0012016203950640102,
+    "score_p99": 0.0015553548436842762
+  }
+}

@@ -1,0 +1,21 @@
+# Tested with Python 3.13 (Linux). Pinned to the exact versions used to produce the
+# committed artifacts and reported results.
+# --- core ML / data ---
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+joblib==1.6.0
+matplotlib==3.11.2
+# --- serving ---
+fastapi==0.165.0
+pydantic==2.13.5
+uvicorn==0.54.0
+# --- benchmarking / testing ---
+requests==2.34.2
+httpx==0.29.0
+psutil==7.2.2
+pytest==9.1.1
+# --- PDF report generation (reports/build_report.py) ---
+reportlab==5.0.1

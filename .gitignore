@@ -1,0 +1,20 @@
+# Raw data is downloaded by data/download_data.py (150 MB; not committed)
+data/*.csv
+data/*.zip
+data/splits/
+# Large generated outputs
+reports/batch_predictions*.csv
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+# Secrets (never commit)
+.env
+*.pem
