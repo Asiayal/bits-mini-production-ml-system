@@ -11,16 +11,19 @@ from src.config import MODEL_PATH, RAW_INPUT_FEATURES, SPLIT_DIR  # noqa: E402
 
 
 def _sample_rows():
-    """A few real test-partition rows if splits exist, else a synthetic legit-looking row."""
+    """One legitimate and one fraudulent real transaction (from splits, or committed samples)."""
     path = SPLIT_DIR / "test.csv"
     if path.exists():
         df = pd.read_csv(path, nrows=20000)
         legit = df[df.Class == 0].iloc[0]
         fraud = df[df.Class == 1].iloc[0] if (df.Class == 1).any() else legit
         return legit, fraud
-    row = pd.Series({c: 0.0 for c in RAW_INPUT_FEATURES})
-    row["Time"], row["Amount"] = 3600.0, 25.0
-    return row, row
+    # Fresh clone without data: fall back to the committed real sample transactions.
+    import json
+
+    legit = json.loads((ROOT / "serving" / "sample_request_legit.json").read_text())
+    fraud = json.loads((ROOT / "serving" / "sample_request.json").read_text())
+    return pd.Series({c: legit[c] for c in RAW_INPUT_FEATURES}), pd.Series({c: fraud[c] for c in RAW_INPUT_FEATURES})
 
 
 @pytest.fixture(scope="session")

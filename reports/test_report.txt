@@ -53,4 +53,4 @@ tests/test_model.py::test_tampered_artifact_rejected_by_checksum PASSED  [ 95%]
 tests/test_model.py::test_artifact_with_wrong_feature_order_rejected PASSED [ 97%]
 tests/test_model.py::test_batch_cli_preserves_ids_and_rejects_bad_rows PASSED [100%]
 
-============================== 48 passed in 4.08s ==============================
+============================== 48 passed in 3.95s ==============================
